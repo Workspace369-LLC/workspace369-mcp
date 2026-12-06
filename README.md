@@ -6,7 +6,7 @@
 
 <p align="center">
   The official remote <a href="https://modelcontextprotocol.io">Model Context Protocol</a> server for <a href="https://workspace369.com/">Workspace369</a>:<br>
-  CRM, proposals, e-sign contracts, invoices, projects, calendar and time tracking for your AI apps.
+  CRM, proposals, online contracts, invoices, projects, calendar and time tracking for your AI apps.
 </p>
 
 <p align="center">
@@ -33,7 +33,7 @@
 
 ---
 
-[Workspace369](https://workspace369.com/) is the all-in-one workspace for businesses that deliver client work: CRM, proposals, contracts and e-signature, invoices and payments, projects and tasks, calendar and booking, time tracking, a shared inbox and workflows.
+[Workspace369](https://workspace369.com/) is the all-in-one workspace for businesses that deliver client work: CRM, proposals, online contracts, invoices and payments, projects and tasks, calendar and booking, time tracking, a shared inbox and workflows.
 
 Connect Claude, ChatGPT, Cursor, VS Code, Windsurf or any MCP client to your Workspace369 workspace. The AI app can then look up a client, draft an invoice or proposal, schedule work, log time or reply to a lead in plain language. Every call runs as you, within your own permissions.
 
@@ -49,7 +49,7 @@ This repository holds the public listing metadata ([`server.json`](server.json))
 
 ## Connect
 
-You sign in with a Workspace369 account, and the MCP server works on every plan. No account yet? [Start a free trial](https://app.workspace369.com/signup?utm_source=github-workspace369-mcp&utm_medium=readme&utm_campaign=ai-builders-crm&next=ai-connections). The trial starts when you save your card (nothing is charged for 14 days).
+You sign in with a Workspace369 account, and the MCP server works on every plan (Cadet through Enterprise). No account yet? [Start a free trial](https://app.workspace369.com/signup?utm_source=github-workspace369-mcp&utm_medium=readme&utm_campaign=ai-builders-crm&next=ai-connections). The 14-day free trial (Cadet through Commander) starts when you save your card — nothing is charged for 14 days.
 
 **Claude (claude.ai, Desktop):** add a custom connector with the URL, then sign in.
 
@@ -155,7 +155,7 @@ Use Workspace369 as the backend when an AI coding agent builds your own CRM, cli
 - **Overview:** [Build a CRM with AI on Workspace369](https://workspace369.com/build-a-crm-with-ai/?utm_source=github-workspace369-mcp&utm_medium=readme&utm_campaign=ai-builders-crm&utm_content=build_section)
 - **Guide:** [Build a custom CRM with an AI coding agent](https://docs.workspace369.com/v/2026.3/build-with-ai/build-a-custom-crm-with-an-ai-coding-agent/)
 - **Your app's server over HTTPS:** call the same MCP endpoint with a personal access token ([how](https://docs.workspace369.com/v/2026.3/build-with-ai/call-workspace369-from-your-app-over-https/)).
-- **REST:** the [Builder API](https://docs.workspace369.com/v/2026.3/build-with-ai/call-workspace369-over-http-builder-api/) at `https://mcp.workspace369.com/v1` gives each resource its own URL and has an [OpenAPI spec](https://mcp.workspace369.com/v1/openapi.json). It's available on every paid plan, Cadet and up (a trial counts once a card is saved).
+- **REST:** the [Builder API](https://docs.workspace369.com/v/2026.3/build-with-ai/call-workspace369-over-http-builder-api/) at `https://mcp.workspace369.com/v1` gives each resource its own URL and has an [OpenAPI spec](https://mcp.workspace369.com/v1/openapi.json). It's included on every plan from Cadet through Enterprise (trials included once a card is saved).
 - **Starter app:** [crm-starter](https://github.com/Workspace369-LLC/crm-starter) is a Next.js CRM template on Workspace369, with a sample-data mode that needs no account.
 - **Ready-made calls:** see [`examples/`](examples/) for curl calls and client config files.
 - **Rather have it built for you?** [App369](https://app369.com/fixed-price/custom-crm-build/?utm_source=github-workspace369-mcp&utm_medium=readme&utm_campaign=ai-builders-crm&utm_content=build_section) builds custom CRMs at a fixed price, quoted after a $450 scoping.
@@ -193,8 +193,9 @@ Use Workspace369 as the backend when an AI coding agent builds your own CRM, cli
 - MCP integration page: https://workspace369.com/integrations/mcp/
 - CRM MCP server guide: https://workspace369.com/blog/crm-mcp-server/
 - Docs: https://docs.workspace369.com/
-- Pricing (14-day free trial): https://workspace369.com/pricing/
+- Pricing (14-day free trial on Cadet–Commander): https://workspace369.com/pricing/
 - iPhone app: https://apps.apple.com/us/app/workspace369/id6475013419
+- Android app: https://play.google.com/store/apps/details?id=com.workspace369.app
 - Support: support@workspace369.com
 - Trust center: https://workspace369.com/trust/
 
